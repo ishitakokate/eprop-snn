@@ -123,6 +123,9 @@ Confirms Project Dopamine's beneficial reward schedule protects sensitivity
 in a genuinely different context — an actively learning network, not just 
 a passive reward-response neuron.
 
+### 09 — E-Prop Coincidence Detection
+Applies e-prop to the coincidence detection task, training a single shared synaptic weight from a binary success/failure signal (tau fixed at 10 ms) to fire on inputs 2 ms apart but stay silent on inputs 15 ms apart. Documents three distinct debugging episodes (an eligibility trace attached to the wrong object that froze learning entirely, a "learning curve" that was really a single update, and a trace sampled before the second input had arrived) before reaching valid results. Finds the weight converges into the analytically derived working window (~0.44–0.66) from both sides, using only potentiation from a too-weak start (0.2 → 0.4614) and only depression from a too-strong start (0.8 → 0.6592), validating both halves of the signed learning rule. Also finds e-prop halts the moment errors stop, parking the weight at the edge of the working range with little robustness margin, which motivates the upcoming noise and dropout mitigation notebook.
+
 ---
 
 ## Connection to Project Dopamine
