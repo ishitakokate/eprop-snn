@@ -1,4 +1,4 @@
-hi# E-Prop SNN
+# E-Prop SNN
 ### Implementing Eligibility Propagation in Spiking Neural Networks
 
 **Status:** Active — building from foundations toward full recurrent implementation  
